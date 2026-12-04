@@ -31,6 +31,7 @@ Homepage = "https://github.com/emkay-voice/ovos-calendar-plugin-sync"
 Issues = "https://github.com/emkay-voice/ovos-calendar-plugin-sync/issues"
 Contract = "https://github.com/emkay-voice/ovos-PHAL-plugin-calendar/blob/main/SPEC.md"
 Sync = "https://github.com/emkay-voice/ovos-PHAL-plugin-sync"
+Icon = "https://raw.githubusercontent.com/emkay-voice/ovos-calendar-plugin-sync/main/icon.png"
 
 [project.entry-points."opm.calendar"]
 my = "ovos_calendar_plugin_sync:SyncedMySource"
