@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ovos-calendar-plugin-sync"
+version = "0.1.0a1"
+description = "Your own calendars, schedules and lists on every device of yours: ovos-PHAL-plugin-calendar's my source kept with ovos-PHAL-plugin-sync, no server"
+readme = "README.md"
+license = {text = "Apache-2.0"}
+authors = [{name = "emkay-voice"}]
+maintainers = [{name = "Andreas Lorensen"}]
+requires-python = ">=3.10"
+keywords = ["ovos", "openvoiceos", "plugin", "calendar", "lists", "sync", "emkay"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "License :: OSI Approved :: Apache Software License",
+    "Programming Language :: Python :: 3",
+    "Topic :: Office/Business :: Scheduling",
+]
+dependencies = [
+    "ovos-PHAL-plugin-calendar>=0.1.0a1",
+    "ovos-bus-client>=0.0.8",
+]
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[project.urls]
+Homepage = "https://github.com/emkay-voice/ovos-calendar-plugin-sync"
+Issues = "https://github.com/emkay-voice/ovos-calendar-plugin-sync/issues"
+Contract = "https://github.com/emkay-voice/ovos-PHAL-plugin-calendar/blob/main/SPEC.md"
+Sync = "https://github.com/emkay-voice/ovos-PHAL-plugin-sync"
+
+[project.entry-points."opm.calendar"]
+my = "ovos_calendar_plugin_sync:SyncedMySource"
+
+[tool.setuptools]
+packages = ["ovos_calendar_plugin_sync"]
