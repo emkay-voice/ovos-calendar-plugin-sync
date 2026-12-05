@@ -1,5 +1,8 @@
 # <img src='icon.png' card_color='#5C6BC0' width='50' height='50' style='vertical-align:bottom'/> ovos-calendar-plugin-sync
 
+> **Concept** – an idea being tried out: built, but not yet used day to day.
+> It may change a lot, or be dropped. Not in the Emkay store yet.
+
 Your own calendars, schedules and lists on every device of yours. Installed
 next to [ovos-PHAL-plugin-calendar](https://github.com/emkay-voice/ovos-PHAL-plugin-calendar),
 it takes the place of the built-in `my` source (which keeps them on the one
