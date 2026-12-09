@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "ovos-calendar-plugin-sync"
-version = "0.1.0"
+version = "0.1.1"
 description = "Your own calendars, schedules and lists on every device of yours: ovos-PHAL-plugin-calendar's my source kept with ovos-PHAL-plugin-sync, no server"
 readme = "README.md"
 license = {text = "Apache-2.0"}
